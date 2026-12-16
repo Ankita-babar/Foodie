@@ -1,0 +1,7 @@
+target/
+src/main/resources/application-local.properties
+.env
+.vscode/
+.idea/
+*.iml
+.DS_Store
